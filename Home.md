@@ -12,13 +12,13 @@ In both cases you should download the repo, extract it, and copy the file of the
 
 There are two ways to download your adventure's data from MSFPA.
 
-If you have the [MSPFA Extras Userscript](https://mspfa.com/?s=36596&p=1) installed, then in the adventure info page of your adventure there will be an EXPORT button, this will let you select from 2 formats to download your adventure, select the JSON format. This is the preferred way of downloading your adventure data.
+If you have the [MSPFA Extras Userscript](https://mspfa.com/?s=36596&p=1) installed, then in the adventure info page of your adventure there will be an EXPORT button, this will let you select from 2 formats to download your adventure, select the JSON format.
 
-If you do not have the userscript, you can download your adventure data by going to any page of your adventure, opening the browser console with ctrl+shift+i, typing `MSPFA.story` into your console and then copying the object it returns. Which can be done by right clicking the upper left of the console message and selecting "Copy Object". Pasting this in a text file for safe keeping is a good idea.
+Otherwise on your adventure's page editor if you scroll down to the bottom there is an Export Data button which will let you download the same data.
 
 ## 3. Loading your data into the Template
 
-In your template folder there is a file named **adventure.json**. This is where your adventure data should go. If you have gone with the first method of downloading your data, you can simply remove this file, place your own in it's place, and rename it to **adventure.json**. Else if you have copied your data from the console, you can open **adventure.json** in a text editor, remove it's contents and replace it with your own.
+In your template folder there is a file named **adventure.json**. This is where your adventure data should go. Simply remove this file, place your own in it's place, and rename it to **adventure.json**.
 
 ## Other infomation
 
